@@ -1,4 +1,5 @@
-#!/usr/bin/env python2
+# -*- coding: utf-8 -*-
+#!/usr/bin/python
 # WebDAV Upload Client
 # Author: UnknownGh05t
 # Team: LulzGhost
